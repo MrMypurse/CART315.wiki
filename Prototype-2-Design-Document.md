@@ -41,7 +41,7 @@ You, a wild beast who grew up in the forest, return home as the new spring arriv
 
 ## Thank you for playing!
 
-##Feedback from playtesting
+## Feedback from playtesting
 
 - The aesthetic is peaceful and the environment resembles a forest with habitations. 
 
