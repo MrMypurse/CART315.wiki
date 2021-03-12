@@ -40,3 +40,19 @@ You, a wild beast who grew up in the forest, return home as the new spring arriv
 
 
 ## Thank you for playing!
+
+##Feedback from playtesting
+
+- The aesthetic is peaceful and the environment resembles a forest with habitations. 
+
+- Sound effects would definitely help to set up a more dynamic environment.
+
+- The dialog box always sits on the screen, which interferes with gameplay. UI needs improvement, such as having an option to close the dialogue screen.
+
+- The mouse control is too sensitive on WebGL, some adjustments need to be made.
+
+- Multiple dialog options can enhance the gaming experience.
+
+- Some players encountered bugs while having a conversation with the butterfuly. 
+
+- The game is very small, more content would be better.
