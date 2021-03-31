@@ -52,3 +52,15 @@ This is a 2D platformer that tells the story of a young witch. She finds herself
 
 ## Feedback from playtesting
 
+- Many reported delays with key inputs.
+
+- Everyone finds the control easy to use except the scrolling dialogue system.
+
+- Dialogue system can be improved by changing it to solely mouse control(Click on dialogue options to choose) or solely key controls(A, D and ENTER to select). The scrolling mechanism is confusing to the players.
+
+- The atmosphere is cute and quirky, it gives the players the desire to explore.
+
+- The platform can be more difficult by enlarging the space between platforms.
+
+- NPC should have more meaningful dialogues, such as giving directions or giving tasks.
+
