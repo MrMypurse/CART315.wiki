@@ -23,8 +23,17 @@ You find yourself in the deepest corner of an infinite forest, with nothing but 
 
 
 ## Game Test Questions:
+- Was the game scary? If not, how can it be improved?
 
+- Were the controls easy to use? Did you check out the Controls menu from the main menu to learn how to play?
 
+- Was there any issue with the audio?
+
+- Did you have a sense of the storyline? How do you think the story will develop?
+
+- Did you encounter bugs? (Delay with E key on my end)
+
+- Would you prefer a story-based game where you explore your surroundings or a game with more actions (fighting enemies)?
 
 
 ## Thank you for playing!
