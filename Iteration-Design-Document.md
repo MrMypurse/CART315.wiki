@@ -1,4 +1,3 @@
-# Prototype 1 Design Document
 
 ## Name 
 Alone
