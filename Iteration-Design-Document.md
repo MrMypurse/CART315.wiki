@@ -51,7 +51,7 @@ You find yourself in the deepest corner of an infinite forest, with nothing but 
 
 - Adding enemies that will either attack/chase/simply lurk in the shadow can create a good sense of tension during gameplay
 
-- Play testers that the game can improve by having visual cues of what the pill looks like and the player should be able to physically pick it up.
+- Playtesters suggest that the game can be improved by having visual cues of what the pill looks like and the player should be able to physically pick it up.
 
 
 
